@@ -59,7 +59,7 @@ truth = "1.4.4"
 turbine = "1.2.0"
 koin = "4.2.2"
 koin-plugin = "1.0.1"
-kotzilla = "2.3.3"
+kotzilla = "3.0.1"
 
 [bundles]
 androidx-compose-ui-test = ["androidx-compose-ui-test", "androidx-compose-ui-testManifest"]
